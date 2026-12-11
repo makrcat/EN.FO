@@ -5,7 +5,7 @@
 The **EN.FO** is a personal project for tracking the environment when outdoors. It measures altitude (pressure), temperature, humidity, and air quality through the BME680 chip. And it also has games now :3c
 
 
-Around the end stages submitted to hack club stardance.
+Around the end stages submitted to hack club stardance. (didn't get sorted in queue so I just made it anyway)
 
 
 
