@@ -336,7 +336,7 @@ class PacManGame:
 class PacManPage(GamePage):
     def __init__(self, store):
         super().__init__(
-            header="Circuit Pac-Man",
+            header="Pac Man",
             fps=8,
         )
 

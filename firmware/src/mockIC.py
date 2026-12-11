@@ -1,6 +1,5 @@
 
 import random
-
 class MockBME680:
     def __init__(self):
         self._temp = 24.5
@@ -11,7 +10,6 @@ class MockBME680:
 
     @property
     def temperature(self):
-        # Add a tiny random walk to simulate real sensor noise
         self._temp += random.uniform(-0.1, 0.1)
         return self._temp
 

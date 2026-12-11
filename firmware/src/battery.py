@@ -70,7 +70,11 @@ class Battery:
         return 0
 
     def update(self, voltage=3.6):
+        print(voltage)
+
+
         p_100 = self._voltage_to_percentage(voltage)
+        
         self.signal.text = f"{p_100}%"
         
         percentage = p_100 / 100

@@ -95,10 +95,12 @@ def get_voltage():
     global battery_pin, COMPUTER
     
     if not COMPUTER:
-        pv = battery_pin.value / 65535 * 3.7
-        return pv * 2.0
+        pv = (battery_pin.value / 65535) * 3.3
+        return pv * 4.03
     else:
         return 3.3
+
+
 
 
 data_store = DataStore(bme680)
